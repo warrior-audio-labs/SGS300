@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="380" viewBox="0 0 420 380">
+<rect width="420" height="380" fill="#1f1f1f"/>
+<rect x="5" y="5" width="410" height="370" rx="4" fill="none" stroke="#555" stroke-width="1"/>
+<text x="210" y="16" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">SGS 300</text>
+<text x="210" y="29" fill="#b0b0b0" font-family="Arial, sans-serif" font-size="8" font-weight="normal" text-anchor="middle">Wavetable Complex Oscillator</text>
+<text x="35" y="28" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Freq</text>
+<text x="105" y="28" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Fine</text>
+<text x="175" y="28" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Pitch CV</text>
+<text x="105" y="80" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Audio FM</text>
+<text x="175" y="80" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">FM Amt</text>
+<text x="35" y="80" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Pitch Att</text>
+<text x="35" y="132" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Green</text>
+<text x="35" y="184" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Red</text>
+<text x="105" y="132" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Green CV</text>
+<text x="105" y="184" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Red CV</text>
+<text x="35" y="236" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Morph</text>
+<text x="105" y="236" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Morph CV</text>
+<text x="175" y="236" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Morph Att</text>
+<text x="35" y="288" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Warp</text>
+<text x="105" y="288" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Warp CV</text>
+<text x="175" y="288" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Warp Att</text>
+<text x="175" y="132" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Skew G</text>
+<text x="175" y="184" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Skew R</text>
+<text x="245" y="28" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Mod Freq</text>
+<text x="315" y="28" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Fine</text>
+<text x="385" y="28" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Range</text>
+<text x="245" y="80" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Shape</text>
+<text x="315" y="80" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Pitch CV</text>
+<text x="245" y="132" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Audio FM</text>
+<text x="315" y="132" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">FM Amt</text>
+<text x="385" y="80" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Pitch Att</text>
+<text x="385" y="132" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Mod Pitch</text>
+<text x="245" y="184" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Mod Warp</text>
+<text x="315" y="184" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Mod Morph</text>
+<text x="385" y="184" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Index</text>
+<text x="245" y="236" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Index CV</text>
+<text x="315" y="236" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Index Att</text>
+<text x="385" y="236" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Sync</text>
+<text x="245" y="288" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Sync Trig</text>
+<text x="105" y="338" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Principal Out</text>
+<text x="315" y="338" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Mod Out</text>
+</svg>

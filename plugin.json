@@ -1,0 +1,26 @@
+{
+  "slug": "SGS300",
+  "name": "SGS 300",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/SGS300",
+  "manualUrl": "https://github.com/warrior-audio-labs/SGS300",
+  "sourceUrl": "https://github.com/warrior-audio-labs/SGS300",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "SGS300",
+      "name": "SGS 300",
+      "description": "Wavetable Complex Oscillator \u2014 dual wavetable principal oscillator with modulation oscillator, in the Buchla 259e manner, accessible for RackAccess.",
+      "tags": [
+        "Oscillator",
+        "Utility"
+      ]
+    }
+  ]
+}
